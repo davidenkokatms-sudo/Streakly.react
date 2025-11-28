@@ -35,7 +35,7 @@ function App() {
 
 
   return (
-    <div className="bg-white p-8">
+    <div className="bg-white p-9">
       <div className="flex justify-between">
         <h1 className="text-3xl font-bold">Мои привычки</h1>
         <button className="bg-blue-800 text-white py-2 px-4 rounded-xl" onClick={openWindow}>Добавить новую привычку</button>
